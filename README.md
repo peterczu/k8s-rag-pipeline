@@ -72,3 +72,8 @@ I built this with help from an AI assistant, running and verifying each step on 
 - Deleting a note does not remove its chunks from Qdrant.
 - Chunking can split YAML blocks.
 - Planned: containerize the API, CI/CD, monitoring, and Qdrant backups to NFS.
+
+## Demo
+
+![Answer from my notes](docs/images/answer.png)
+![Question outside my notes](docs/images/declined.png)
