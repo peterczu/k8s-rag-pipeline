@@ -1,6 +1,8 @@
 import requests
-
-url = "https://qdrant.clearfastai.com/healthz"
+import os
+from dotenv import load_dotenv
+load_dotenv()
+url = os.getenv("QDRANT_URL", "").rstrip("/") + "/healthz"
 print(f"Testing connection to {url}...")
 
 try:
